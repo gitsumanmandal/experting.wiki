@@ -1,12 +1,12 @@
-# card-validator
-An application to validate credit card numbers which is basically an implementation of Luhn Algorithm
+# experting
+An application to learn and expertise English Vocabulary. It helps you to remember words, also one can see how many time he/she has learned the word so that one can keep track of his/her pace of learning and set level of learning
 
 # Technology Stack
-For front end development, normal HTML, CSS, JS, JQuery is there, along with MVC architecture, Angular JS, Bootstrap.
+For front end development, normal HTML, CSS, JS, JQuery is there, along with Bootstrap.
 
 For backend development, Node JS is used, with Express JS framework.
 
-*NO DB USED (JSON FILES USED TO STORE DATA)
+As datastore MySQL DB is used
 
 # Deployment Guide
 Download the entire project and place it in a particular file (for example, place it under DEMO folder)
@@ -34,7 +34,7 @@ You may find the deployed product [HERE](https://card-validator-application.hero
 This is a Free Heroku App Server
 
 # Summary
-One can use this tool for above mentioned purpose as well as for education of Full Stack Application Development using Node JS, Express JS, Angular JS
+One can use this tool for above mentioned purpose as well as for education of Full Stack Application Development using Node JS, Express JS
 
 # Screen Shots
 ## Screen shot 1
